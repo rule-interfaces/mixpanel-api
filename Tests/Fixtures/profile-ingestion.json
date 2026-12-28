@@ -1,0 +1,105 @@
+{
+  "namespace": "Mixpanel.Ingestion",
+  "module": "Mixpanel Ingestion",
+  "also": [
+    "Tests/Fixtures/identity.openapi.yaml",
+    "Tests/Fixtures/feature-flags.openapi.yaml"
+  ],
+  "renames": {
+    "Tests/Fixtures/identity.openapi.yaml": {
+      "/import": "/import#identity-merge"
+    }
+  },
+  "omitted": [
+    "Content-Type",
+    "Content-Encoding"
+  ],
+  "operations": {
+    "POST /track#identity-create-alias": "createAlias",
+    "POST /import#identity-merge": "merge",
+    "GET /lookup-tables": "list",
+    "POST /engage#profile-numerical-add": "add",
+    "POST /engage#profile-list-append": "append",
+    "POST /engage#profile-list-remove": "remove",
+    "POST /groups#group-remove-from-list": "remove",
+    "POST /engage#profile-set": "set",
+    "POST /groups#group-set": "set",
+    "POST /engage#profile-set-once": "setOnce",
+    "POST /groups#group-set-once": "setOnce",
+    "POST /engage#profile-union": "union",
+    "POST /groups#group-union": "union",
+    "POST /engage#profile-unset": "unset",
+    "POST /groups#group-unset": "unset",
+    "POST /engage#profile-batch-update": "batch",
+    "POST /groups#group-batch-update": "batch",
+    "POST /engage#profile-delete": "delete",
+    "POST /groups#group-delete": "delete"
+  },
+  "corrections": {
+    "paths": {
+      "/groups#group-union": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "required": [
+                      "$token",
+                      "$group_key",
+                      "$group_id",
+                      "$union"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/groups#group-delete": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "required": [
+                      "$token",
+                      "$group_key",
+                      "$group_id",
+                      "$delete"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/import#identity-merge": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "properties": {
+                      "properties": {
+                        "properties": {
+                          "token": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

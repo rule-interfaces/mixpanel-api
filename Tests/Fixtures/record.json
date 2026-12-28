@@ -1,0 +1,553 @@
+{
+  "calls": {
+    "DELETE /data-deletions/v3.0/{tracking_id}": "dataDeletions.tracking(_:).delete",
+    "DELETE /organizations/{organizationId}/service-accounts/{serviceAccountId}": "organization(_:).serviceAccount(_:).delete",
+    "DELETE /projects/{projectId}/annotations/{annotationId}": "project(_:).annotation(_:).delete",
+    "DELETE /projects/{projectId}/schemas": "project(_:).schemas.delete",
+    "DELETE /projects/{projectId}/schemas/{entityType}": "project(_:).entity(_:).delete",
+    "DELETE /projects/{projectId}/schemas/{entityType}/{name}": "project(_:).schema(_:_:).delete",
+    "DELETE /projects/{projectId}/warehouse-sources/imports/{importId}": "project(_:).warehouseSources.warehouseImport(_:).delete",
+    "DELETE /projects/{projectId}/workspaces/{workspace_id}/feature-flags/{flag_id}": "project(_:).workspace(_:).flag(_:).delete",
+    "DELETE /workspaces/{workspace_id}/experiments/{experiment_id}": "workspace(_:).experiment(_:).delete",
+    "DELETE /workspaces/{workspace_id}/experiments/{experiment_id}/archive": "workspace(_:).experiment(_:).archive.delete",
+    "GET /data-deletions/v3.0/{tracking_id}": "dataDeletions.tracking(_:).get",
+    "GET /data-retrievals/v3.0/{tracking_id}": "dataRetrievals.tracking(_:).get",
+    "GET /organizations/{organizationId}/service-accounts": "organization(_:).serviceAccounts.list",
+    "GET /organizations/{organizationId}/service-accounts/{serviceAccountId}": "organization(_:).serviceAccount(_:).get",
+    "GET /projects/{projectId}/annotations": "project(_:).annotations.list",
+    "GET /projects/{projectId}/annotations/tags": "project(_:).annotations.tags.list",
+    "GET /projects/{projectId}/annotations/{annotationId}": "project(_:).annotation(_:).get",
+    "GET /projects/{projectId}/schemas": "project(_:).schemas.list",
+    "GET /projects/{projectId}/schemas/{entityType}": "project(_:).entity(_:).list",
+    "GET /projects/{projectId}/schemas/{entityType}/{name}": "project(_:).schema(_:_:).get",
+    "GET /projects/{projectId}/service-accounts": "project(_:).serviceAccounts.list",
+    "GET /projects/{projectId}/warehouse-sources/imports": "project(_:).warehouseSources.imports.list",
+    "GET /projects/{projectId}/warehouse-sources/imports/{importId}": "project(_:).warehouseSources.warehouseImport(_:).get",
+    "GET /projects/{projectId}/warehouse-sources/imports/{importId}/history": "project(_:).warehouseSources.warehouseImport(_:).history.list",
+    "GET /projects/{projectId}/workspaces/{workspace_id}/feature-flags": "project(_:).workspace(_:).featureFlags.list",
+    "GET /projects/{projectId}/workspaces/{workspace_id}/feature-flags/{flag_id}": "project(_:).workspace(_:).flag(_:).get",
+    "GET /workspaces/{workspace_id}/experiments": "workspace(_:).experiments.list",
+    "GET /workspaces/{workspace_id}/experiments/{experiment_id}": "workspace(_:).experiment(_:).get",
+    "PATCH /projects/{projectId}/annotations/{annotationId}": "project(_:).annotation(_:).update",
+    "PATCH /projects/{projectId}/warehouse-sources/imports/{importId}": "project(_:).warehouseSources.warehouseImport(_:).update",
+    "PATCH /workspaces/{workspace_id}/experiments/{experiment_id}": "workspace(_:).experiment(_:).update",
+    "PATCH /workspaces/{workspace_id}/experiments/{experiment_id}/decide": "workspace(_:).experiment(_:).decide.update",
+    "POST /data-deletions/v3.0": "dataDeletions.v3.create",
+    "POST /data-retrievals/v3.0": "dataRetrievals.v3.create",
+    "POST /organizations/{organizationId}/service-accounts": "organization(_:).serviceAccounts.create",
+    "POST /organizations/{organizationId}/service-accounts/add-to-project": "organization(_:).serviceAccounts.addToProject.create",
+    "POST /organizations/{organizationId}/service-accounts/remove-from-project": "organization(_:).serviceAccounts.removeFromProject.create",
+    "POST /projects/{projectId}/annotations": "project(_:).annotations.create",
+    "POST /projects/{projectId}/annotations/tags": "project(_:).annotations.tags.create",
+    "POST /projects/{projectId}/schemas": "project(_:).schemas.create",
+    "POST /projects/{projectId}/schemas/{entityType}/{name}": "project(_:).schema(_:_:).update",
+    "POST /projects/{projectId}/warehouse-sources/imports/event-stream": "project(_:).warehouseSources.imports.eventStream.create",
+    "POST /projects/{projectId}/warehouse-sources/imports/groups": "project(_:).warehouseSources.imports.groups.create",
+    "POST /projects/{projectId}/warehouse-sources/imports/lookup-table": "project(_:).warehouseSources.imports.lookupTable.create",
+    "POST /projects/{projectId}/warehouse-sources/imports/people": "project(_:).warehouseSources.imports.people.create",
+    "POST /projects/{projectId}/workspaces/{workspace_id}/feature-flags": "project(_:).workspace(_:).featureFlags.create",
+    "POST /workspaces/{workspace_id}/experiments": "workspace(_:).experiments.create",
+    "POST /workspaces/{workspace_id}/experiments/{experiment_id}/archive": "workspace(_:).experiment(_:).archive.create",
+    "PUT /projects/{projectId}/warehouse-sources/imports/{importId}/manual-sync": "project(_:).warehouseSources.warehouseImport(_:).manualSync.run",
+    "PUT /projects/{projectId}/workspaces/{workspace_id}/feature-flags/{flag_id}": "project(_:).workspace(_:).flag(_:).replace",
+    "PUT /workspaces/{workspace_id}/experiments/{experiment_id}/force_conclude": "workspace(_:).experiment(_:).forceConclude.run",
+    "PUT /workspaces/{workspace_id}/experiments/{experiment_id}/launch": "workspace(_:).experiment(_:).launch.run"
+  },
+  "cases": {
+    "Mixpanel.API.Organizations.ServiceAccounts.AddToProject.Request.Create.Projects.Role": {
+      "admin": "admin",
+      "analyst": "analyst",
+      "consumer": "consumer",
+      "owner": "owner"
+    },
+    "Mixpanel.API.Organizations.ServiceAccounts.Request.Create.Projects.Role": {
+      "admin": "admin",
+      "analyst": "analyst",
+      "consumer": "consumer",
+      "owner": "owner"
+    },
+    "Mixpanel.API.Organizations.ServiceAccounts.Request.Create.Role": {
+      "admin": "admin",
+      "analyst": "analyst",
+      "consumer": "consumer",
+      "owner": "owner"
+    },
+    "Mixpanel.API.Projects.Schemas.Request.Update.Properties.TypeValue": {
+      "array": "array",
+      "boolean": "boolean",
+      "integer": "integer",
+      "null": "null",
+      "number": "number",
+      "object": "object",
+      "string": "string"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.EventStream.Request.Create.ImportType": {
+      "event_stream": "eventStream"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.EventStream.Request.Create.SyncMode": {
+      "full_sync": "fullSync",
+      "mirror_mode": "mirrorMode",
+      "one_time": "oneTime",
+      "time_based": "timeBased"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Groups.Request.Create.ImportType": {
+      "groups": "groups"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Groups.Request.Create.SyncMode": {
+      "full_sync": "fullSync",
+      "mirror_mode": "mirrorMode",
+      "one_time": "oneTime",
+      "time_based": "timeBased"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Request.Create.ImportType": {
+      "lookup_table": "lookupTable"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Request.Create.MixpanelProperty.ResourceType": {
+      "event": "event",
+      "user": "user"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Request.Create.SyncMode": {
+      "full_sync": "fullSync",
+      "one_time": "oneTime"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.People.Request.Create.ImportType": {
+      "people": "people"
+    },
+    "Mixpanel.API.Projects.WarehouseSources.Imports.People.Request.Create.SyncMode": {
+      "full_sync": "fullSync",
+      "mirror_mode": "mirrorMode",
+      "one_time": "oneTime",
+      "time_based": "timeBased"
+    },
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Create.DataGroupId": {
+      "integer": "integer",
+      "string": "text"
+    },
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Create.ServingMethod": {
+      "client": "client",
+      "remote_only": "remoteOnly",
+      "remote_or_local": "remoteOrLocal",
+      "server": "server"
+    },
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Create.Status": {
+      "archived": "archived",
+      "disabled": "disabled",
+      "enabled": "enabled"
+    },
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.ListQuery.IncludeArchived": {
+      "false": "false",
+      "true": "true"
+    },
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Replace.DataGroupId": {
+      "integer": "integer",
+      "string": "text"
+    },
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Replace.ServingMethod": {
+      "client": "client",
+      "remote_only": "remoteOnly",
+      "remote_or_local": "remoteOrLocal",
+      "server": "server"
+    },
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Replace.Status": {
+      "archived": "archived",
+      "disabled": "disabled",
+      "enabled": "enabled"
+    },
+    "Mixpanel.CheckRetrievalResponse.Results.Status": {
+      "FAILURE": "failure",
+      "NOT_FOUND": "notFound",
+      "PENDING": "pending",
+      "REVOKED": "revoked",
+      "STAGING": "staging",
+      "STARTED": "started",
+      "SUCCESS": "success",
+      "UNKNOWN": "unknown"
+    },
+    "Mixpanel.DatabricksClusterConfig.DataSecurityMode": {
+      "LEGACY_PASSTHROUGH": "legacyPassthrough",
+      "LEGACY_SINGLE_USER": "legacySingleUser",
+      "LEGACY_SINGLE_USER_STANDARD": "legacySingleUserStandard",
+      "LEGACY_TABLE_ACL": "legacyTableAcl",
+      "NONE": "none",
+      "SINGLE_USER": "singleUser",
+      "USER_ISOLATION": "userIsolation"
+    },
+    "Mixpanel.DatabricksClusterConfig.RuntimeEngine": {
+      "PHOTON": "photon",
+      "STANDARD": "standard"
+    },
+    "Mixpanel.DeleteExperimentApiResponse.Status": {
+      "ok": "ok"
+    },
+    "Mixpanel.DeleteExperimentResponse": {
+      "DeleteExperimentApiResponse": "deleteExperimentApiResponse",
+      "ExperimentApiErrorResponse": "experimentApiErrorResponse"
+    },
+    "Mixpanel.DeleteFeatureFlagApiResponse.Status": {
+      "ok": "ok"
+    },
+    "Mixpanel.DeleteFeatureFlagResponse": {
+      "DeleteFeatureFlagApiResponse": "deleteFeatureFlagApiResponse",
+      "ManagementApiErrorResponse": "managementApiErrorResponse"
+    },
+    "Mixpanel.DeletionJobResult.Status": {
+      "FAILURE": "failure",
+      "NOT_FOUND": "notFound",
+      "PENDING": "pending",
+      "REVOKED": "revoked",
+      "STAGING": "staging",
+      "STARTED": "started",
+      "SUCCESS": "success",
+      "UNKNOWN": "unknown"
+    },
+    "Mixpanel.ExperimentApiErrorResponse.Error": {
+      "object": "object",
+      "string": "text"
+    },
+    "Mixpanel.ExperimentApiErrorResponse.Status": {
+      "error": "error"
+    },
+    "Mixpanel.ExperimentApiResponse.Status": {
+      "active": "active",
+      "concluded": "concluded",
+      "draft": "draft",
+      "fail": "fail",
+      "success": "success"
+    },
+    "Mixpanel.FeatureFlagApiResponse.ContentType": {
+      "feature-flags": "featureFlags"
+    },
+    "Mixpanel.FeatureFlagApiResponse.DataGroupId": {
+      "integer": "integer",
+      "string": "text"
+    },
+    "Mixpanel.FeatureFlagApiResponse.ServingMethod": {
+      "client": "client",
+      "remote_only": "remoteOnly",
+      "remote_or_local": "remoteOrLocal",
+      "server": "server"
+    },
+    "Mixpanel.FeatureFlagApiResponse.Status": {
+      "archived": "archived",
+      "disabled": "disabled",
+      "enabled": "enabled"
+    },
+    "Mixpanel.ImportJobHistory.Runs.Status": {
+      "CANCELLED": "cancelled",
+      "FAILED": "failed",
+      "RUNNING": "running",
+      "SUCCEEDED": "succeeded"
+    },
+    "Mixpanel.ListExperimentResponse": {
+      "ExperimentApiErrorResponse": "experimentApiErrorResponse",
+      "ListExperimentApiResponse": "listExperimentApiResponse"
+    },
+    "Mixpanel.ListFeatureFlagResponse": {
+      "ListFeatureFlagApiResponse": "listFeatureFlagApiResponse",
+      "ManagementApiErrorResponse": "managementApiErrorResponse"
+    },
+    "Mixpanel.ListServiceAccountsForProjectResponse.Results.Role": {
+      "admin": "admin",
+      "analyst": "analyst",
+      "consumer": "consumer",
+      "owner": "owner"
+    },
+    "Mixpanel.ListServiceAccountsForProjectResponse.Results.TargetType": {
+      "individual": "individual",
+      "organization": "organization",
+      "team": "team"
+    },
+    "Mixpanel.ManagementApiErrorResponse.Error": {
+      "object": "object",
+      "string": "text"
+    },
+    "Mixpanel.ManagementApiErrorResponse.Status": {
+      "error": "error"
+    },
+    "Mixpanel.ManagementVariant.Value": {
+      "boolean": "flag",
+      "string": "text"
+    },
+    "Mixpanel.RuntimeEventRule.Duration": {
+      "end_of_session": "endOfSession",
+      "indefinitely": "indefinitely"
+    },
+    "Mixpanel.RuntimeEventRule.TimeWindow": {
+      "while_flag_enabled": "whileFlagEnabled"
+    },
+    "Mixpanel.Schema.Properties.TypeValue": {
+      "array": "array",
+      "boolean": "boolean",
+      "integer": "integer",
+      "null": "null",
+      "number": "number",
+      "object": "object",
+      "string": "string"
+    },
+    "Mixpanel.SchemaEntry.EntityType": {
+      "event": "event",
+      "profile": "profile"
+    },
+    "Mixpanel.SingleExperimentApiResponse.Status": {
+      "ok": "ok"
+    },
+    "Mixpanel.SingleExperimentResponse": {
+      "ExperimentApiErrorResponse": "experimentApiErrorResponse",
+      "SingleExperimentApiResponse": "singleExperimentApiResponse"
+    },
+    "Mixpanel.SingleFeatureFlagApiResponse.Status": {
+      "ok": "ok"
+    },
+    "Mixpanel.SingleFeatureFlagResponse": {
+      "ManagementApiErrorResponse": "managementApiErrorResponse",
+      "SingleFeatureFlagApiResponse": "singleFeatureFlagApiResponse"
+    },
+    "Mixpanel.WarehouseImport.ImportType": {
+      "event_stream": "eventStream",
+      "event_sync": "eventSync",
+      "groups": "groups",
+      "lookup_table": "lookupTable",
+      "people": "people"
+    },
+    "Mixpanel.WarehouseImport.SyncMode": {
+      "full_sync": "fullSync",
+      "mirror_mode": "mirrorMode",
+      "one_time": "oneTime",
+      "time_based": "timeBased"
+    },
+    "Mixpanel.WarehouseImportDetail.ImportType": {
+      "event_stream": "eventStream",
+      "event_sync": "eventSync",
+      "groups": "groups",
+      "lookup_table": "lookupTable",
+      "people": "people"
+    },
+    "Mixpanel.WarehouseImportDetail.SyncMode": {
+      "full_sync": "fullSync",
+      "mirror_mode": "mirrorMode",
+      "one_time": "oneTime",
+      "time_based": "timeBased"
+    }
+  },
+  "nested": [
+    "Mixpanel.API.DataDeletions.V3.Request.Create",
+    "Mixpanel.API.DataDeletions.V3.Request.CreateQuery",
+    "Mixpanel.API.DataDeletions.V3.Request.DeleteQuery",
+    "Mixpanel.API.DataDeletions.V3.Request.GetQuery",
+    "Mixpanel.API.DataRetrievals.V3.Request.Create",
+    "Mixpanel.API.DataRetrievals.V3.Request.CreateQuery",
+    "Mixpanel.API.DataRetrievals.V3.Request.GetQuery",
+    "Mixpanel.API.Organizations.ServiceAccounts.AddToProject.Reply.Create",
+    "Mixpanel.API.Organizations.ServiceAccounts.AddToProject.Request.Create",
+    "Mixpanel.API.Organizations.ServiceAccounts.AddToProject.Request.Create.Projects",
+    "Mixpanel.API.Organizations.ServiceAccounts.AddToProject.Request.Create.Projects.Role",
+    "Mixpanel.API.Organizations.ServiceAccounts.RemoveFromProject.Reply.Create",
+    "Mixpanel.API.Organizations.ServiceAccounts.RemoveFromProject.Request.Create",
+    "Mixpanel.API.Organizations.ServiceAccounts.RemoveFromProject.Request.Create.Projects",
+    "Mixpanel.API.Organizations.ServiceAccounts.Request.Create",
+    "Mixpanel.API.Organizations.ServiceAccounts.Request.Create.Projects",
+    "Mixpanel.API.Organizations.ServiceAccounts.Request.Create.Projects.Role",
+    "Mixpanel.API.Organizations.ServiceAccounts.Request.Create.Role",
+    "Mixpanel.API.Projects.Annotations.Request.Create",
+    "Mixpanel.API.Projects.Annotations.Request.ListQuery",
+    "Mixpanel.API.Projects.Annotations.Request.Update",
+    "Mixpanel.API.Projects.Annotations.Tags.Request.Create",
+    "Mixpanel.API.Projects.Schemas.Request.Create",
+    "Mixpanel.API.Projects.Schemas.Request.DeleteProjectIdEntityTypeQuery",
+    "Mixpanel.API.Projects.Schemas.Request.ListProjectIdEntityTypeQuery",
+    "Mixpanel.API.Projects.Schemas.Request.Update",
+    "Mixpanel.API.Projects.Schemas.Request.Update.Metadata",
+    "Mixpanel.API.Projects.Schemas.Request.Update.Metadata.ComMixpanel",
+    "Mixpanel.API.Projects.Schemas.Request.Update.Properties",
+    "Mixpanel.API.Projects.Schemas.Request.Update.Properties.Metadata",
+    "Mixpanel.API.Projects.Schemas.Request.Update.Properties.Metadata.ComMixpanel",
+    "Mixpanel.API.Projects.Schemas.Request.Update.Properties.TypeValue",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.EventStream.Reply.Create",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.EventStream.Request.Create",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.EventStream.Request.Create.ImportType",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.EventStream.Request.Create.SyncMode",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Groups.Reply.Create",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Groups.Request.Create",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Groups.Request.Create.ImportType",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Groups.Request.Create.SyncMode",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.History.Reply.List",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Reply.Create",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Request.Create",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Request.Create.ImportType",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Request.Create.MixpanelProperty",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Request.Create.MixpanelProperty.ResourceType",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.LookupTable.Request.Create.SyncMode",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.ManualSync.Reply.Run",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.ManualSync.Reply.Run.Results",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.People.Reply.Create",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.People.Request.Create",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.People.Request.Create.ImportType",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.People.Request.Create.SyncMode",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Reply.Delete",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Reply.Get",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Reply.List",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Reply.Update",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Request.Delete",
+    "Mixpanel.API.Projects.WarehouseSources.Imports.Request.Update",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Create",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Create.DataGroupId",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Create.ServingMethod",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Create.Status",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.ListQuery",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.ListQuery.IncludeArchived",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Replace",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Replace.DataGroupId",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Replace.ServingMethod",
+    "Mixpanel.API.Projects.Workspaces.FeatureFlags.Request.Replace.Status",
+    "Mixpanel.API.Workspaces.Experiments.Decide.Request.Update",
+    "Mixpanel.API.Workspaces.Experiments.ForceConclude.Request.Run",
+    "Mixpanel.API.Workspaces.Experiments.Request.Create",
+    "Mixpanel.API.Workspaces.Experiments.Request.Update",
+    "Mixpanel.BatchUploadSchemasResponse.Results",
+    "Mixpanel.CheckRetrievalResponse.Results",
+    "Mixpanel.CheckRetrievalResponse.Results.Status",
+    "Mixpanel.CreateServiceAccountResponse.Results",
+    "Mixpanel.DatabricksClusterConfig.Autoscale",
+    "Mixpanel.DatabricksClusterConfig.DataSecurityMode",
+    "Mixpanel.DatabricksClusterConfig.RuntimeEngine",
+    "Mixpanel.DeleteAnnotationsResponse.Results",
+    "Mixpanel.DeleteExperimentApiResponse.Status",
+    "Mixpanel.DeleteFeatureFlagApiResponse.Status",
+    "Mixpanel.DeleteSchemasResponse.Results",
+    "Mixpanel.DeletionJobResult.Status",
+    "Mixpanel.ExperimentApiErrorResponse.Error",
+    "Mixpanel.ExperimentApiErrorResponse.Status",
+    "Mixpanel.ExperimentApiResponse.Status",
+    "Mixpanel.FeatureFlagApiResponse.ContentType",
+    "Mixpanel.FeatureFlagApiResponse.DataGroupId",
+    "Mixpanel.FeatureFlagApiResponse.ServingMethod",
+    "Mixpanel.FeatureFlagApiResponse.Status",
+    "Mixpanel.ImportJobHistory.Runs",
+    "Mixpanel.ImportJobHistory.Runs.Status",
+    "Mixpanel.JobCreated.Results",
+    "Mixpanel.ListServiceAccountsForProjectResponse.Results",
+    "Mixpanel.ListServiceAccountsForProjectResponse.Results.Role",
+    "Mixpanel.ListServiceAccountsForProjectResponse.Results.TargetType",
+    "Mixpanel.ManagementApiErrorResponse.Error",
+    "Mixpanel.ManagementApiErrorResponse.Status",
+    "Mixpanel.ManagementVariant.Value",
+    "Mixpanel.RuntimeEventRule.Duration",
+    "Mixpanel.RuntimeEventRule.TimeWindow",
+    "Mixpanel.Schema.Metadata",
+    "Mixpanel.Schema.Metadata.ComMixpanel",
+    "Mixpanel.Schema.Properties",
+    "Mixpanel.Schema.Properties.Metadata",
+    "Mixpanel.Schema.Properties.Metadata.ComMixpanel",
+    "Mixpanel.Schema.Properties.TypeValue",
+    "Mixpanel.SchemaEntry.EntityType",
+    "Mixpanel.SingleExperimentApiResponse.Status",
+    "Mixpanel.SingleFeatureFlagApiResponse.Status",
+    "Mixpanel.WarehouseImport.ImportType",
+    "Mixpanel.WarehouseImport.SyncMode",
+    "Mixpanel.WarehouseImportDetail.ImportType",
+    "Mixpanel.WarehouseImportDetail.SyncMode"
+  ],
+  "operations": {
+    "DELETE /data-deletions/v3.0/{tracking_id}": "dataDeletions.v3.delete(trackingId:_:)",
+    "DELETE /organizations/{organizationId}/service-accounts/{serviceAccountId}": "organizations.serviceAccounts.delete(organizationId:serviceAccountId:)",
+    "DELETE /projects/{projectId}/annotations/{annotationId}": "projects.annotations.delete(projectId:annotationId:)",
+    "DELETE /projects/{projectId}/schemas": "projects.schemas.delete(projectId:)",
+    "DELETE /projects/{projectId}/schemas/{entityType}": "projects.schemas.delete(projectId:entityType:_:)",
+    "DELETE /projects/{projectId}/schemas/{entityType}/{name}": "projects.schemas.delete(projectId:entityType:name:)",
+    "DELETE /projects/{projectId}/warehouse-sources/imports/{importId}": "projects.warehouseSources.imports.delete(projectId:importId:_:)",
+    "DELETE /projects/{projectId}/workspaces/{workspace_id}/feature-flags/{flag_id}": "projects.workspaces.featureFlags.delete(projectId:workspaceId:flagId:)",
+    "DELETE /workspaces/{workspace_id}/experiments/{experiment_id}": "workspaces.experiments.delete(workspaceId:experimentId:)",
+    "DELETE /workspaces/{workspace_id}/experiments/{experiment_id}/archive": "workspaces.experiments.archive.delete(workspaceId:experimentId:)",
+    "GET /data-deletions/v3.0/{tracking_id}": "dataDeletions.v3.get(trackingId:_:)",
+    "GET /data-retrievals/v3.0/{tracking_id}": "dataRetrievals.v3.get(trackingId:_:)",
+    "GET /organizations/{organizationId}/service-accounts": "organizations.serviceAccounts.list(organizationId:)",
+    "GET /organizations/{organizationId}/service-accounts/{serviceAccountId}": "organizations.serviceAccounts.get(organizationId:serviceAccountId:)",
+    "GET /projects/{projectId}/annotations": "projects.annotations.list(projectId:_:)",
+    "GET /projects/{projectId}/annotations/tags": "projects.annotations.tags.list(projectId:)",
+    "GET /projects/{projectId}/annotations/{annotationId}": "projects.annotations.get(projectId:annotationId:)",
+    "GET /projects/{projectId}/schemas": "projects.schemas.list(projectId:)",
+    "GET /projects/{projectId}/schemas/{entityType}": "projects.schemas.list(projectId:entityType:_:)",
+    "GET /projects/{projectId}/schemas/{entityType}/{name}": "projects.schemas.get(projectId:entityType:name:)",
+    "GET /projects/{projectId}/service-accounts": "projects.serviceAccounts.list(projectId:)",
+    "GET /projects/{projectId}/warehouse-sources/imports": "projects.warehouseSources.imports.list(projectId:)",
+    "GET /projects/{projectId}/warehouse-sources/imports/{importId}": "projects.warehouseSources.imports.get(projectId:importId:)",
+    "GET /projects/{projectId}/warehouse-sources/imports/{importId}/history": "projects.warehouseSources.imports.history.list(projectId:importId:)",
+    "GET /projects/{projectId}/workspaces/{workspace_id}/feature-flags": "projects.workspaces.featureFlags.list(projectId:workspaceId:_:)",
+    "GET /projects/{projectId}/workspaces/{workspace_id}/feature-flags/{flag_id}": "projects.workspaces.featureFlags.get(projectId:workspaceId:flagId:)",
+    "GET /workspaces/{workspace_id}/experiments": "workspaces.experiments.list(workspaceId:)",
+    "GET /workspaces/{workspace_id}/experiments/{experiment_id}": "workspaces.experiments.get(workspaceId:experimentId:)",
+    "PATCH /projects/{projectId}/annotations/{annotationId}": "projects.annotations.update(projectId:annotationId:_:)",
+    "PATCH /projects/{projectId}/warehouse-sources/imports/{importId}": "projects.warehouseSources.imports.update(projectId:importId:_:)",
+    "PATCH /workspaces/{workspace_id}/experiments/{experiment_id}": "workspaces.experiments.update(workspaceId:experimentId:_:)",
+    "PATCH /workspaces/{workspace_id}/experiments/{experiment_id}/decide": "workspaces.experiments.decide.update(workspaceId:experimentId:_:)",
+    "POST /data-deletions/v3.0": "dataDeletions.v3.create(_:_:)",
+    "POST /data-retrievals/v3.0": "dataRetrievals.v3.create(_:_:)",
+    "POST /organizations/{organizationId}/service-accounts": "organizations.serviceAccounts.create(organizationId:_:)",
+    "POST /organizations/{organizationId}/service-accounts/add-to-project": "organizations.serviceAccounts.addToProject.create(organizationId:_:)",
+    "POST /organizations/{organizationId}/service-accounts/remove-from-project": "organizations.serviceAccounts.removeFromProject.create(organizationId:_:)",
+    "POST /projects/{projectId}/annotations": "projects.annotations.create(projectId:_:)",
+    "POST /projects/{projectId}/annotations/tags": "projects.annotations.tags.create(projectId:_:)",
+    "POST /projects/{projectId}/schemas": "projects.schemas.create(projectId:_:)",
+    "POST /projects/{projectId}/schemas/{entityType}/{name}": "projects.schemas.update(projectId:entityType:name:_:)",
+    "POST /projects/{projectId}/warehouse-sources/imports/event-stream": "projects.warehouseSources.imports.eventStream.create(projectId:_:)",
+    "POST /projects/{projectId}/warehouse-sources/imports/groups": "projects.warehouseSources.imports.groups.create(projectId:_:)",
+    "POST /projects/{projectId}/warehouse-sources/imports/lookup-table": "projects.warehouseSources.imports.lookupTable.create(projectId:_:)",
+    "POST /projects/{projectId}/warehouse-sources/imports/people": "projects.warehouseSources.imports.people.create(projectId:_:)",
+    "POST /projects/{projectId}/workspaces/{workspace_id}/feature-flags": "projects.workspaces.featureFlags.create(projectId:workspaceId:_:)",
+    "POST /workspaces/{workspace_id}/experiments": "workspaces.experiments.create(workspaceId:_:)",
+    "POST /workspaces/{workspace_id}/experiments/{experiment_id}/archive": "workspaces.experiments.archive.create(workspaceId:experimentId:_:)",
+    "PUT /projects/{projectId}/warehouse-sources/imports/{importId}/manual-sync": "projects.warehouseSources.imports.manualSync.run(projectId:importId:_:)",
+    "PUT /projects/{projectId}/workspaces/{workspace_id}/feature-flags/{flag_id}": "projects.workspaces.featureFlags.replace(projectId:workspaceId:flagId:_:)",
+    "PUT /workspaces/{workspace_id}/experiments/{experiment_id}/force_conclude": "workspaces.experiments.forceConclude.run(workspaceId:experimentId:_:)",
+    "PUT /workspaces/{workspace_id}/experiments/{experiment_id}/launch": "workspaces.experiments.launch.run(workspaceId:experimentId:_:)"
+  },
+  "types": {
+    "AnnotationTag": "AnnotationTag",
+    "AnnotationsEntry": "AnnotationsEntry",
+    "BatchUploadSchemasResponse": "BatchUploadSchemasResponse",
+    "CheckDeletionResponse": "CheckDeletionResponse",
+    "CheckRetrievalResponse": "CheckRetrievalResponse",
+    "CreateServiceAccountResponse": "CreateServiceAccountResponse",
+    "DatabricksClusterConfig": "DatabricksClusterConfig",
+    "DatabricksParams": "DatabricksParams",
+    "DeleteAnnotationsResponse": "DeleteAnnotationsResponse",
+    "DeleteExperimentApiResponse": "DeleteExperimentApiResponse",
+    "DeleteExperimentResponse": "DeleteExperimentResponse",
+    "DeleteFeatureFlagApiResponse": "DeleteFeatureFlagApiResponse",
+    "DeleteFeatureFlagResponse": "DeleteFeatureFlagResponse",
+    "DeleteSchemasResponse": "DeleteSchemasResponse",
+    "DeletionJobResult": "DeletionJobResult",
+    "ExperimentApiErrorResponse": "ExperimentApiErrorResponse",
+    "ExperimentApiResponse": "ExperimentApiResponse",
+    "FeatureFlagApiResponse": "FeatureFlagApiResponse",
+    "GetAnnotationsResponse": "GetAnnotationsResponse",
+    "ImportJobHistory": "ImportJobHistory",
+    "JobCreated": "JobCreated",
+    "ListAnnotationsResponse": "ListAnnotationsResponse",
+    "ListExperimentApiResponse": "ListExperimentApiResponse",
+    "ListExperimentResponse": "ListExperimentResponse",
+    "ListFeatureFlagApiResponse": "ListFeatureFlagApiResponse",
+    "ListFeatureFlagResponse": "ListFeatureFlagResponse",
+    "ListSchemasResponse": "ListSchemasResponse",
+    "ListServiceAccountsForProjectResponse": "ListServiceAccountsForProjectResponse",
+    "ListServiceAccountsResponse": "ListServiceAccountsResponse",
+    "ManagementApiErrorResponse": "ManagementApiErrorResponse",
+    "ManagementRollout": "ManagementRollout",
+    "ManagementRuleSet": "ManagementRuleSet",
+    "ManagementVariant": "ManagementVariant",
+    "ManagementVariantOverride": "ManagementVariantOverride",
+    "RuntimeEventRule": "RuntimeEventRule",
+    "Schema": "Schema",
+    "SchemaEntry": "SchemaEntry",
+    "ServiceAccountRead": "ServiceAccountRead",
+    "SimpleTag": "SimpleTag",
+    "SingleExperimentApiResponse": "SingleExperimentApiResponse",
+    "SingleExperimentResponse": "SingleExperimentResponse",
+    "SingleFeatureFlagApiResponse": "SingleFeatureFlagApiResponse",
+    "SingleFeatureFlagResponse": "SingleFeatureFlagResponse",
+    "UploadSchemasResponse": "UploadSchemasResponse",
+    "UserInfo": "UserInfo",
+    "WarehouseImport": "WarehouseImport",
+    "WarehouseImportDetail": "WarehouseImportDetail"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "namespace": "Mixpanel.Export",
+  "module": "Mixpanel Export",
+  "also": [
+    "Tests/Fixtures/data-pipelines.openapi.yaml"
+  ],
+  "omitted": [
+    "Accept-Encoding"
+  ],
+  "operations": {
+    "GET /nessie/pipeline/jobs": "list"
+  },
+  "corrections": {
+    "paths": {
+      "/export": {
+        "get": {
+          "responses": {
+            "200": {
+              "content": {
+                "text/plain": null,
+                "application/x-ndjson": {
+                  "schema": {
+                    "$ref": "#/components/schemas/ExportedEvent"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "ExportedEvent": {
+          "type": "object",
+          "required": [
+            "event",
+            "properties"
+          ],
+          "properties": {
+            "event": {
+              "type": "string"
+            },
+            "properties": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

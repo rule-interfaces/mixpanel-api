@@ -1,0 +1,40 @@
+{
+  "calls": {
+    "GET /export": "export.get",
+    "GET /nessie/pipeline/jobs": "nessie.pipeline.jobs.list",
+    "GET /nessie/pipeline/status": "nessie.pipeline.status.get",
+    "GET /nessie/pipeline/timeline": "nessie.pipeline.timeline.get",
+    "POST /nessie/pipeline/cancel": "nessie.pipeline.cancel.create",
+    "POST /nessie/pipeline/create": "nessie.pipeline.create.create",
+    "POST /nessie/pipeline/edit": "nessie.pipeline.edit.create",
+    "POST /nessie/pipeline/pause": "nessie.pipeline.pause.create",
+    "POST /nessie/pipeline/resume": "nessie.pipeline.resume.create"
+  },
+  "nested": [
+    "Mixpanel.Export.API.Export.Request.GetQuery",
+    "Mixpanel.Export.API.Nessie.Pipeline.Cancel.Request.Create",
+    "Mixpanel.Export.API.Nessie.Pipeline.Jobs.Request.ListQuery",
+    "Mixpanel.Export.API.Nessie.Pipeline.Pause.Request.Create",
+    "Mixpanel.Export.API.Nessie.Pipeline.Resume.Request.Create",
+    "Mixpanel.Export.API.Nessie.Pipeline.Status.Request.GetQuery",
+    "Mixpanel.Export.API.Nessie.Pipeline.Timeline.Request.GetQuery",
+    "Mixpanel.Export.PipelineStatusResponse.Canceled",
+    "Mixpanel.Export.PipelineStatusResponse.Retried",
+    "Mixpanel.Export.PipelineStatusResponse.Succeeded"
+  ],
+  "operations": {
+    "GET /export": "export.get(_:)",
+    "GET /nessie/pipeline/jobs": "nessie.pipeline.jobs.list(_:)",
+    "GET /nessie/pipeline/status": "nessie.pipeline.status.get(_:)",
+    "GET /nessie/pipeline/timeline": "nessie.pipeline.timeline.get(_:)",
+    "POST /nessie/pipeline/cancel": "nessie.pipeline.cancel.create(_:)",
+    "POST /nessie/pipeline/create": "nessie.pipeline.create.create()",
+    "POST /nessie/pipeline/edit": "nessie.pipeline.edit.create()",
+    "POST /nessie/pipeline/pause": "nessie.pipeline.pause.create(_:)",
+    "POST /nessie/pipeline/resume": "nessie.pipeline.resume.create(_:)"
+  },
+  "types": {
+    "ExportedEvent": "ExportedEvent",
+    "PipelineStatusResponse": "PipelineStatusResponse"
+  }
+}

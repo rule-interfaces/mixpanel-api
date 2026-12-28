@@ -1,0 +1,10 @@
+{
+  "namespace": "Mixpanel.Query",
+  "module": "Mixpanel Query",
+  "operations": {
+    "GET /funnels/list": "get",
+    "POST /cohorts/list": "get",
+    "POST /engage": "query",
+    "POST /jql": "query"
+  }
+}

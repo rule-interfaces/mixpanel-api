@@ -1,0 +1,52 @@
+{
+  "namespace": "Mixpanel",
+  "module": "Mixpanel",
+  "also": [
+    "Tests/Fixtures/experiments.openapi.yaml",
+    "Tests/Fixtures/feature-flags-management.openapi.yaml",
+    "Tests/Fixtures/gdpr.openapi.yaml",
+    "Tests/Fixtures/lexicon-schemas.openapi.yaml",
+    "Tests/Fixtures/service-accounts.openapi.yaml",
+    "Tests/Fixtures/warehouse-connectors.openapi.yaml"
+  ],
+  "steps": {
+    "/data-deletions/v3.0": "v3",
+    "/data-retrievals/v3.0": "v3",
+    "/organizations/{organizationId}": "organization",
+    "/organizations/{organizationId}/service-accounts/{serviceAccountId}": "serviceAccount",
+    "/projects/{projectId}": "project",
+    "/projects/{projectId}/annotations/{annotationId}": "annotation",
+    "/projects/{projectId}/schemas/{entityType}": "entity",
+    "/projects/{projectId}/schemas/{entityType}/{name}": "schema",
+    "/projects/{projectId}/warehouse-sources/imports/{importId}": "warehouseImport"
+  },
+  "operations": {
+    "GET /projects/{projectId}/annotations": "list",
+    "GET /projects/{projectId}/schemas": "list",
+    "GET /projects/{projectId}/schemas/{entityType}": "list",
+    "GET /workspaces/{workspace_id}/experiments": "list",
+    "GET /projects/{projectId}/workspaces/{workspace_id}/feature-flags": "list",
+    "GET /organizations/{organizationId}/service-accounts": "list",
+    "GET /projects/{projectId}/service-accounts": "list",
+    "GET /projects/{projectId}/warehouse-sources/imports": "list",
+    "GET /projects/{projectId}/warehouse-sources/imports/{importId}/history": "list",
+    "PUT /workspaces/{workspace_id}/experiments/{experiment_id}/launch": "run",
+    "PUT /workspaces/{workspace_id}/experiments/{experiment_id}/force_conclude": "run",
+    "PUT /projects/{projectId}/warehouse-sources/imports/{importId}/manual-sync": "run"
+  },
+  "renames": {
+    "Tests/Fixtures/feature-flags-management.openapi.yaml": {
+      "/projects/{project_id}/workspaces/{workspace_id}/feature-flags": "/projects/{projectId}/workspaces/{workspace_id}/feature-flags",
+      "/projects/{project_id}/workspaces/{workspace_id}/feature-flags/{flag_id}": "/projects/{projectId}/workspaces/{workspace_id}/feature-flags/{flag_id}"
+    }
+  },
+  "corrections": {
+    "components": {
+      "parameters": {
+        "ProjectId": {
+          "name": "projectId"
+        }
+      }
+    }
+  }
+}

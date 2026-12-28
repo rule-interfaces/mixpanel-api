@@ -1,0 +1,218 @@
+{
+  "calls": {
+    "GET /events": "events.get",
+    "GET /events/names": "events.names.list",
+    "GET /events/properties": "events.properties.get",
+    "GET /events/properties/top": "events.properties.top.get",
+    "GET /events/properties/values": "events.properties.values.list",
+    "GET /events/top": "events.top.get",
+    "GET /funnels": "funnels.get",
+    "GET /funnels/list": "funnels.list.get",
+    "GET /insights": "insights.get",
+    "GET /retention": "retention.get",
+    "GET /retention/addiction": "retention.addiction.get",
+    "GET /segmentation": "segmentation.get",
+    "GET /segmentation/average": "segmentation.average.get",
+    "GET /segmentation/numeric": "segmentation.numeric.get",
+    "GET /segmentation/sum": "segmentation.sum.get",
+    "GET /stream/query": "stream.query.get",
+    "POST /cohorts/list": "cohorts.list.get",
+    "POST /engage": "engage.query",
+    "POST /jql": "jql.query"
+  },
+  "cases": {
+    "Mixpanel.Query.API.Events.Names.Request.ListQuery.TypeValue": {
+      "average": "average",
+      "general": "general",
+      "unique": "unique"
+    },
+    "Mixpanel.Query.API.Events.Properties.Request.GetQuery.Format": {
+      "csv": "csv",
+      "json": "json"
+    },
+    "Mixpanel.Query.API.Events.Properties.Request.GetQuery.TypeValue": {
+      "average": "average",
+      "general": "general",
+      "unique": "unique"
+    },
+    "Mixpanel.Query.API.Events.Properties.Request.GetQuery.Unit": {
+      "day": "day",
+      "hour": "hour",
+      "minute": "minute",
+      "month": "month",
+      "week": "week"
+    },
+    "Mixpanel.Query.API.Events.Request.GetQuery.Format": {
+      "csv": "csv",
+      "json": "json"
+    },
+    "Mixpanel.Query.API.Events.Request.GetQuery.TypeValue": {
+      "average": "average",
+      "general": "general",
+      "unique": "unique"
+    },
+    "Mixpanel.Query.API.Events.Request.GetQuery.Unit": {
+      "day": "day",
+      "hour": "hour",
+      "minute": "minute",
+      "month": "month",
+      "week": "week"
+    },
+    "Mixpanel.Query.API.Events.Top.Request.GetQuery.TypeValue": {
+      "average": "average",
+      "general": "general",
+      "unique": "unique"
+    },
+    "Mixpanel.Query.API.Funnels.Request.GetQuery.LengthUnit": {
+      "day": "day",
+      "hour": "hour",
+      "minute": "minute",
+      "second": "second"
+    },
+    "Mixpanel.Query.API.Funnels.Request.GetQuery.Unit": {
+      "day": "day",
+      "month": "month",
+      "week": "week"
+    },
+    "Mixpanel.Query.API.Retention.Addiction.Request.GetQuery.AddictionUnit": {
+      "day": "day",
+      "hour": "hour"
+    },
+    "Mixpanel.Query.API.Retention.Addiction.Request.GetQuery.Unit": {
+      "day": "day",
+      "month": "month",
+      "week": "week"
+    },
+    "Mixpanel.Query.API.Retention.Request.GetQuery.RetentionType": {
+      "birth": "birth",
+      "compounded": "compounded"
+    },
+    "Mixpanel.Query.API.Retention.Request.GetQuery.Unit": {
+      "day": "day",
+      "month": "month",
+      "week": "week"
+    },
+    "Mixpanel.Query.API.Segmentation.Average.Request.GetQuery.Unit": {
+      "day": "day",
+      "hour": "hour"
+    },
+    "Mixpanel.Query.API.Segmentation.Numeric.Request.GetQuery.TypeValue": {
+      "average": "average",
+      "general": "general",
+      "unique": "unique"
+    },
+    "Mixpanel.Query.API.Segmentation.Numeric.Request.GetQuery.Unit": {
+      "day": "day",
+      "hour": "hour"
+    },
+    "Mixpanel.Query.API.Segmentation.Request.GetQuery.TypeValue": {
+      "average": "average",
+      "general": "general",
+      "unique": "unique"
+    },
+    "Mixpanel.Query.API.Segmentation.Request.GetQuery.Unit": {
+      "day": "day",
+      "hour": "hour",
+      "minute": "minute",
+      "month": "month"
+    },
+    "Mixpanel.Query.API.Segmentation.Sum.Request.GetQuery.Unit": {
+      "day": "day",
+      "hour": "hour"
+    }
+  },
+  "nested": [
+    "Mixpanel.Query.API.Cohorts.List.Reply.Get",
+    "Mixpanel.Query.API.Cohorts.List.Request.GetQuery",
+    "Mixpanel.Query.API.Engage.Reply.Query",
+    "Mixpanel.Query.API.Engage.Reply.Query.Results",
+    "Mixpanel.Query.API.Engage.Request.Query",
+    "Mixpanel.Query.API.Engage.Request.Query2",
+    "Mixpanel.Query.API.Events.Names.Request.ListQuery",
+    "Mixpanel.Query.API.Events.Names.Request.ListQuery.TypeValue",
+    "Mixpanel.Query.API.Events.Properties.Reply.Get",
+    "Mixpanel.Query.API.Events.Properties.Reply.Get.Data",
+    "Mixpanel.Query.API.Events.Properties.Request.GetQuery",
+    "Mixpanel.Query.API.Events.Properties.Request.GetQuery.Format",
+    "Mixpanel.Query.API.Events.Properties.Request.GetQuery.TypeValue",
+    "Mixpanel.Query.API.Events.Properties.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Events.Properties.Top.Reply.Get",
+    "Mixpanel.Query.API.Events.Properties.Top.Request.GetQuery",
+    "Mixpanel.Query.API.Events.Properties.Values.Request.ListQuery",
+    "Mixpanel.Query.API.Events.Reply.Get",
+    "Mixpanel.Query.API.Events.Reply.Get.Data",
+    "Mixpanel.Query.API.Events.Request.GetQuery",
+    "Mixpanel.Query.API.Events.Request.GetQuery.Format",
+    "Mixpanel.Query.API.Events.Request.GetQuery.TypeValue",
+    "Mixpanel.Query.API.Events.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Events.Top.Reply.Get",
+    "Mixpanel.Query.API.Events.Top.Reply.Get.Events",
+    "Mixpanel.Query.API.Events.Top.Request.GetQuery",
+    "Mixpanel.Query.API.Events.Top.Request.GetQuery.TypeValue",
+    "Mixpanel.Query.API.Funnels.List.Reply.Get",
+    "Mixpanel.Query.API.Funnels.List.Request.GetQuery",
+    "Mixpanel.Query.API.Funnels.Reply.Get",
+    "Mixpanel.Query.API.Funnels.Reply.Get.Data",
+    "Mixpanel.Query.API.Funnels.Reply.Get.Data.Analysis",
+    "Mixpanel.Query.API.Funnels.Reply.Get.Data.Steps",
+    "Mixpanel.Query.API.Funnels.Reply.Get.Meta",
+    "Mixpanel.Query.API.Funnels.Request.GetQuery",
+    "Mixpanel.Query.API.Funnels.Request.GetQuery.LengthUnit",
+    "Mixpanel.Query.API.Funnels.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Insights.Reply.Get",
+    "Mixpanel.Query.API.Insights.Reply.Get.DateRange",
+    "Mixpanel.Query.API.Insights.Request.GetQuery",
+    "Mixpanel.Query.API.Jql.Request.Query",
+    "Mixpanel.Query.API.Jql.Request.Query2",
+    "Mixpanel.Query.API.Retention.Addiction.Reply.Get",
+    "Mixpanel.Query.API.Retention.Addiction.Request.GetQuery",
+    "Mixpanel.Query.API.Retention.Addiction.Request.GetQuery.AddictionUnit",
+    "Mixpanel.Query.API.Retention.Addiction.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Retention.Reply.Get",
+    "Mixpanel.Query.API.Retention.Request.GetQuery",
+    "Mixpanel.Query.API.Retention.Request.GetQuery.RetentionType",
+    "Mixpanel.Query.API.Retention.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Segmentation.Average.Reply.Get",
+    "Mixpanel.Query.API.Segmentation.Average.Request.GetQuery",
+    "Mixpanel.Query.API.Segmentation.Average.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Segmentation.Numeric.Reply.Get",
+    "Mixpanel.Query.API.Segmentation.Numeric.Reply.Get.Data",
+    "Mixpanel.Query.API.Segmentation.Numeric.Request.GetQuery",
+    "Mixpanel.Query.API.Segmentation.Numeric.Request.GetQuery.TypeValue",
+    "Mixpanel.Query.API.Segmentation.Numeric.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Segmentation.Reply.Get",
+    "Mixpanel.Query.API.Segmentation.Reply.Get.Data",
+    "Mixpanel.Query.API.Segmentation.Request.GetQuery",
+    "Mixpanel.Query.API.Segmentation.Request.GetQuery.TypeValue",
+    "Mixpanel.Query.API.Segmentation.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Segmentation.Sum.Reply.Get",
+    "Mixpanel.Query.API.Segmentation.Sum.Request.GetQuery",
+    "Mixpanel.Query.API.Segmentation.Sum.Request.GetQuery.Unit",
+    "Mixpanel.Query.API.Stream.Query.Reply.Get",
+    "Mixpanel.Query.API.Stream.Query.Reply.Get.Results",
+    "Mixpanel.Query.API.Stream.Query.Reply.Get.Results.Events",
+    "Mixpanel.Query.API.Stream.Query.Request.GetQuery"
+  ],
+  "operations": {
+    "GET /events": "events.get(_:)",
+    "GET /events/names": "events.names.list(_:)",
+    "GET /events/properties": "events.properties.get(_:)",
+    "GET /events/properties/top": "events.properties.top.get(_:)",
+    "GET /events/properties/values": "events.properties.values.list(_:)",
+    "GET /events/top": "events.top.get(_:)",
+    "GET /funnels": "funnels.get(_:)",
+    "GET /funnels/list": "funnels.list.get(_:)",
+    "GET /insights": "insights.get(_:)",
+    "GET /retention": "retention.get(_:)",
+    "GET /retention/addiction": "retention.addiction.get(_:)",
+    "GET /segmentation": "segmentation.get(_:)",
+    "GET /segmentation/average": "segmentation.average.get(_:)",
+    "GET /segmentation/numeric": "segmentation.numeric.get(_:)",
+    "GET /segmentation/sum": "segmentation.sum.get(_:)",
+    "GET /stream/query": "stream.query.get(_:)",
+    "POST /cohorts/list": "cohorts.list.get(_:)",
+    "POST /engage": "engage.query(_:_:)",
+    "POST /jql": "jql.query(_:_:)"
+  },
+  "types": {}
+}
