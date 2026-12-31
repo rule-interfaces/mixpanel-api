@@ -1,0 +1,54 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/annotations.openapi.yaml",
+    "file": "Tests/Fixtures/annotations.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/data-pipelines.openapi.yaml",
+    "file": "Tests/Fixtures/data-pipelines.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/experiments.openapi.yaml",
+    "file": "Tests/Fixtures/experiments.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/export.openapi.yaml",
+    "file": "Tests/Fixtures/export.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/feature-flags-management.openapi.yaml",
+    "file": "Tests/Fixtures/feature-flags-management.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/feature-flags.openapi.yaml",
+    "file": "Tests/Fixtures/feature-flags.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/gdpr.openapi.yaml",
+    "file": "Tests/Fixtures/gdpr.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/identity.openapi.yaml",
+    "file": "Tests/Fixtures/identity.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/ingestion.openapi.yaml",
+    "file": "Tests/Fixtures/ingestion.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/lexicon-schemas.openapi.yaml",
+    "file": "Tests/Fixtures/lexicon-schemas.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/query.openapi.yaml",
+    "file": "Tests/Fixtures/query.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/service-accounts.openapi.yaml",
+    "file": "Tests/Fixtures/service-accounts.openapi.yaml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mixpanel/docs/main/openapi/warehouse-connectors.openapi.yaml",
+    "file": "Tests/Fixtures/warehouse-connectors.openapi.yaml"
+  }
+]

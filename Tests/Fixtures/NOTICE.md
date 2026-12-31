@@ -1,8 +1,7 @@
 # Notice
 
 The thirteen `*.openapi.yaml` files in this folder are Mixpanel's descriptions of its API, copied from the folder
-`openapi` of https://github.com/mixpanel/docs at commit `8ce0b63f161f` (committed 23 December 2026), under the same
-names. They were copied on 28 December 2026. They are unchanged.
+`openapi` of https://github.com/mixpanel/docs on `main`, under the same names. They are unchanged. The weekly update (`.github/workflows/update.yml`) copies them again, from the addresses in `source.json`, so the history of each file says when its copy was made.
 
 Each of them states the MIT License (`info.license`). The repository holds no licence file, so `LICENSE` beside them
 is the standard text of that licence, added here with Mixpanel as the holder. This package is not affiliated with
