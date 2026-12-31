@@ -11,10 +11,10 @@ extension Mixpanel.Path.DataRetrievals {
 }
 
 extension Mixpanel.Path.DataRetrievals.V3 {
-    public func create(
-        _ query: MixpanelContracts.API.DataRetrievals.V3.Request.CreateQuery,
-        _ request: MixpanelContracts.API.DataRetrievals.V3.Request.Create
-    ) async throws(Mixpanel.Failure) -> Mixpanel.JobCreated {
-        try await self.contract.dataRetrievals.v3.create(query, request)
+    public func create(token: String, distinctIds: [String]? = nil, complianceType: String? = nil, disclosureType: String? = nil) async throws(Mixpanel.Failure) -> Mixpanel.JobCreated {
+        try await self.contract.dataRetrievals.v3.create(
+            MixpanelContracts.API.DataRetrievals.V3.Request.CreateQuery(token: token),
+            MixpanelContracts.API.DataRetrievals.V3.Request.Create(distinctIds: distinctIds, complianceType: complianceType, disclosureType: disclosureType)
+        )
     }
 }

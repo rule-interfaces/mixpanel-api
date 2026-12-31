@@ -11,10 +11,10 @@ extension Mixpanel.Path.DataDeletions {
 }
 
 extension Mixpanel.Path.DataDeletions.V3 {
-    public func create(
-        _ query: MixpanelContracts.API.DataDeletions.V3.Request.CreateQuery,
-        _ request: MixpanelContracts.API.DataDeletions.V3.Request.Create
-    ) async throws(Mixpanel.Failure) -> Mixpanel.JobCreated {
-        try await self.contract.dataDeletions.v3.create(query, request)
+    public func create(token: String, distinctIds: [String]? = nil, complianceType: String? = nil) async throws(Mixpanel.Failure) -> Mixpanel.JobCreated {
+        try await self.contract.dataDeletions.v3.create(
+            MixpanelContracts.API.DataDeletions.V3.Request.CreateQuery(token: token),
+            MixpanelContracts.API.DataDeletions.V3.Request.Create(distinctIds: distinctIds, complianceType: complianceType)
+        )
     }
 }
