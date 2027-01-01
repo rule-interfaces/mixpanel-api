@@ -1,5 +1,6 @@
 {
   "namespace": "Mixpanel.Ingestion",
+  "description": "Tests/Fixtures/ingestion.openapi.yaml",
   "module": "Mixpanel Ingestion",
   "also": [
     "Tests/Fixtures/identity.openapi.yaml",

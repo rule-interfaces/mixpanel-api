@@ -1,5 +1,6 @@
 {
   "namespace": "Mixpanel.Query",
+  "description": "Tests/Fixtures/query.openapi.yaml",
   "module": "Mixpanel Query",
   "operations": {
     "GET /funnels/list": "get",

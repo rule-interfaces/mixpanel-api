@@ -1,5 +1,6 @@
 {
   "namespace": "Mixpanel.Export",
+  "description": "Tests/Fixtures/export.openapi.yaml",
   "module": "Mixpanel Export",
   "also": [
     "Tests/Fixtures/data-pipelines.openapi.yaml"
