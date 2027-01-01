@@ -39,13 +39,13 @@ extension Mixpanel.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Mixpanel.Failure.Explanation.coder.serialize(Mixpanel.Failure.Explanation(error: reason), into: &text)
+            text = try Mixpanel.Failure.Explanation.coder.serialize(Mixpanel.Failure.Explanation(error: reason))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
