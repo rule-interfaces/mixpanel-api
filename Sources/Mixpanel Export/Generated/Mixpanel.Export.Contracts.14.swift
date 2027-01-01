@@ -1,5 +1,4 @@
-public import HTTP
-public import HTTP_Router_Stream
+public import Async_Sequence
 public import Mixpanel_Export_Types
 
 extension Mixpanel.Export.Path {
@@ -21,7 +20,7 @@ extension Mixpanel.Export.Path.Export {
         event: String? = nil,
         where: String? = nil,
         timeInMs: Bool? = nil
-    ) async throws(Mixpanel.Export.Failure) -> HTTP.Stream<Mixpanel.Export.ExportedEvent, Mixpanel.Export.Failure> {
+    ) async throws(Mixpanel.Export.Failure) -> Async.Sequence.Witness<Mixpanel.Export.ExportedEvent, Mixpanel.Export.Failure> {
         try await self.contract.export.get(
             MixpanelExportContracts.API.Export.Request.GetQuery(fromDate: fromDate, toDate: toDate, projectId: projectId, limit: limit, event: event, where: `where`, timeInMs: timeInMs)
         )

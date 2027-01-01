@@ -24,6 +24,7 @@ let package = Package(
         .trait(name: "Generator", description: "Mixpanel Generator: writes the Generated folders from the pinned descriptions"),
     ],
     dependencies: [
+        .package(url: "https://github.com/rule-codes/async-sequence", branch: "main"),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/coder", branch: "main", traits: ["Macros", "Syntax"]),
         .package(url: "https://github.com/rule-codes/form", branch: "main", traits: ["IETF_RFC_9562", "Macros"]),
@@ -162,6 +163,7 @@ let package = Package(
         .target(
             name: "Mixpanel Export",
             dependencies: [
+                .product(name: "Async Sequence", package: "async-sequence"),
                 .target(name: "Mixpanel Export Types"),
                 .product(name: "Form", package: "form"),
                 .product(name: "Form Macros", package: "form"),

@@ -1,3 +1,4 @@
+public import Async_Sequence
 public import Form
 public import Form_Macros
 public import HTTP
@@ -14,7 +15,9 @@ extension MixpanelExportContracts.API {
     @Interface(.concrete, inputConformances: ["Swift.Hashable", "Swift.Sendable"])
     public struct Export: Export.Interface, Sendable {
         public protocol Interface {
-            func get(_ query: MixpanelExportContracts.API.Export.Request.GetQuery) async throws(Mixpanel.Export.Failure) -> HTTP.Stream<Mixpanel.Export.ExportedEvent, Mixpanel.Export.Failure>
+            func get(
+                _ query: MixpanelExportContracts.API.Export.Request.GetQuery
+            ) async throws(Mixpanel.Export.Failure) -> Async.Sequence.Witness<Mixpanel.Export.ExportedEvent, Mixpanel.Export.Failure>
         }
     }
 }
