@@ -12,7 +12,10 @@ extension Mixpanel.Query.Path {
 }
 
 extension Mixpanel.Query.Path.Jql {
-    public func query(_ query: MixpanelQueryContracts.API.Jql.Request.Query2, _ request: MixpanelQueryContracts.API.Jql.Request.Query) async throws(Mixpanel.Query.Failure) -> [JSON] {
-        try await self.contract.jql.query(query, request)
+    public func query(projectId: Int64, script: String, workspaceId: Int64? = nil, params: String? = nil) async throws(Mixpanel.Query.Failure) -> [JSON] {
+        try await self.contract.jql.query(
+            MixpanelQueryContracts.API.Jql.Request.Query2(projectId: projectId, workspaceId: workspaceId),
+            MixpanelQueryContracts.API.Jql.Request.Query(script: script, params: params)
+        )
     }
 }

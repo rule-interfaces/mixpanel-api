@@ -38,7 +38,7 @@ extension `Mixpanel.API Tests` {
         let body = #"{"page":0,"page_size":1000,"results":[{"$distinct_id":4,"$properties":{"$email":"example@mixpanel.com"}}],"session_id":"1234567890-EXAMPL","status":"ok","total":1}"#
         let query = Mixpanel.Query.Path(Mixpanel.Query.API(sending: { _ in Self.answer(.ok, body) }))
 
-        let reply = try await query.engage.query(.init(projectId: 1), .init())
+        let reply = try await query.engage.query(projectId: 1)
 
         #expect(reply.pageSize == 1000)
         #expect(reply.sessionId == "1234567890-EXAMPL")

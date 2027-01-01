@@ -12,9 +12,35 @@ extension Mixpanel.Query.Path {
 
 extension Mixpanel.Query.Path.Engage {
     public func query(
-        _ query: MixpanelQueryContracts.API.Engage.Request.Query2,
-        _ request: MixpanelQueryContracts.API.Engage.Request.Query
+        projectId: Int64,
+        workspaceId: Int64? = nil,
+        distinctId: String? = nil,
+        distinctIds: String? = nil,
+        dataGroupId: String? = nil,
+        where: String? = nil,
+        outputProperties: [String]? = nil,
+        sessionId: String? = nil,
+        page: Int64? = nil,
+        behaviors: Int64? = nil,
+        asOfTimestamp: Int64? = nil,
+        filterByCohort: String? = nil,
+        includeAllUsers: Bool? = nil
     ) async throws(Mixpanel.Query.Failure) -> MixpanelQueryContracts.API.Engage.Reply.Query {
-        try await self.contract.engage.query(query, request)
+        try await self.contract.engage.query(
+            MixpanelQueryContracts.API.Engage.Request.Query2(projectId: projectId, workspaceId: workspaceId),
+            MixpanelQueryContracts.API.Engage.Request.Query(
+                distinctId: distinctId,
+                distinctIds: distinctIds,
+                dataGroupId: dataGroupId,
+                where: `where`,
+                outputProperties: outputProperties,
+                sessionId: sessionId,
+                page: page,
+                behaviors: behaviors,
+                asOfTimestamp: asOfTimestamp,
+                filterByCohort: filterByCohort,
+                includeAllUsers: includeAllUsers
+            )
+        )
     }
 }

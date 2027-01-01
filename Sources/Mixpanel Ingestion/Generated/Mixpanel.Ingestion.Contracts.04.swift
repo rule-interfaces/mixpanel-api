@@ -356,7 +356,7 @@ extension MixpanelIngestionContracts.API.Groups.Request {
 }
 
 extension MixpanelIngestionContracts.API.Groups.Request {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct DeleteBody: Hashable, Sendable, JSON.Coded {
         @Named("$token")
         public var token: String
